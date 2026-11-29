@@ -6,13 +6,13 @@ A free, native macOS application for browsing and viewing Microsoft Outlook data
 
 Download the latest release from the [Releases page](https://github.com/rlorenzo/Free-PST-Viewer/releases/latest).
 
-**First launch (Gatekeeper):** This app is not signed with an Apple Developer certificate, so macOS will block it by default. To open it:
+**First launch (Gatekeeper):** The app is not signed with an Apple Developer certificate, so macOS will block it by default. To open it:
 
 1. Download and open the `.dmg`, then drag **Free PST Viewer** to your Applications folder
 2. Right-click (or Control-click) the app and choose **Open**
 3. Click **Open** in the security dialog
 
-This is only required on first launch — after that the app opens normally.
+You only need to do this on first launch.
 
 ## Requirements
 
@@ -22,7 +22,7 @@ This is only required on first launch — after that the app opens normally.
 ## Getting Started
 
 ```bash
-git clone https://github.com/rexlorenzo/Free-PST-Viewer.git
+git clone https://github.com/rlorenzo/Free-PST-Viewer.git
 cd Free-PST-Viewer
 
 # Install git hooks (SwiftLint pre-commit)
@@ -67,13 +67,13 @@ Files can be opened via the **Open PST File...** button (Cmd+O) or by dragging a
 
 ## Features
 
-- **Folder navigation** — hierarchical tree with expand/collapse and item counts
-- **Email viewing** — sortable list with HTML rendering, plain text fallback, and inline images
-- **Search** — metadata and optional body search with date range and sender filters
-- **Export** — single or batch export to `.eml` (RFC 2822) or `.txt` with timestamp preservation
-- **Attachments** — save or open attachments with dangerous file type warnings
-- **Full headers** — expandable transport headers or MAPI property fallback with copy-to-clipboard
-- **Accessibility** — VoiceOver labels, keyboard navigation (Cmd+O), drag-and-drop file opening
+- **Folder navigation**: hierarchical tree with expand/collapse and item counts
+- **Email viewing**: sortable list with HTML rendering, plain text fallback, and inline images
+- **Search**: metadata and optional body search with date range and sender filters
+- **Export**: single or batch export to `.eml` (RFC 2822) or `.txt` with timestamp preservation
+- **Attachments**: save or open attachments with dangerous file type warnings
+- **Full headers**: expandable transport headers or MAPI property fallback with copy-to-clipboard
+- **Accessibility**: VoiceOver labels, keyboard navigation (Cmd+O), drag-and-drop file opening
 
 ## Testing
 
