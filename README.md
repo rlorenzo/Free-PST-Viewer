@@ -1,10 +1,10 @@
 # Free PST Viewer
 
-A free, native macOS application for browsing and viewing Microsoft Outlook data files (.pst and .ost). Built with SwiftUI and [PstReader](https://github.com/hughbe/PstReader), a pure Swift implementation of the MS-PST specification.
+A free, native macOS app for browsing Microsoft Outlook data files (.pst and .ost). Built with SwiftUI and [PstReader](https://github.com/hughbe/PstReader), a pure Swift implementation of the MS-PST specification.
 
 ## Download
 
-Download the latest release from the [Releases page](https://github.com/rlorenzo/Free-PST-Viewer/releases/latest).
+Get the latest release from the [Releases page](https://github.com/rlorenzo/Free-PST-Viewer/releases/latest).
 
 **First launch (Gatekeeper):** The app is not signed with an Apple Developer certificate, so macOS will block it by default. To open it:
 
@@ -12,14 +12,14 @@ Download the latest release from the [Releases page](https://github.com/rlorenzo
 2. Right-click (or Control-click) the app and choose **Open**
 3. Click **Open** in the security dialog
 
-You only need to do this on first launch.
+macOS only asks on first launch.
 
 ## Requirements
 
 - macOS 14.0 (Sonoma) or later
 - Xcode 16.0 or later (for building from source)
 
-## Getting Started
+## Build from source
 
 ```bash
 git clone https://github.com/rlorenzo/Free-PST-Viewer.git
@@ -53,9 +53,9 @@ FreePSTViewer/
 └── Services/      # PSTParserService, SearchService, ExportService
 ```
 
-PstReader handles all PST binary parsing, MAPI property resolution, and lazy data loading via memory-mapped I/O.
+PstReader parses the PST binary format, resolves MAPI properties, and loads data lazily through memory-mapped I/O.
 
-## Supported File Formats
+## Supported file formats
 
 | Format | Extension | Description |
 | ------ | --------- | ----------- |
@@ -63,7 +63,7 @@ PstReader handles all PST binary parsing, MAPI property resolution, and lazy dat
 | ANSI PST | `.pst` | Outlook Personal Storage (ANSI, pre-2003) |
 | OST | `.ost` | Offline Storage Table (Exchange cached mode) |
 
-Files can be opened via the **Open PST File...** button (Cmd+O) or by dragging a `.pst`/`.ost` file onto the application window.
+Open a file with the **Open PST File...** button (Cmd+O), or drag a `.pst` or `.ost` file onto the window.
 
 ## Features
 
@@ -81,28 +81,8 @@ Files can be opened via the **Open PST File...** button (Cmd+O) or by dragging a
 xcodebuild test -project FreePSTViewer.xcodeproj -scheme FreePSTViewer -destination "platform=macOS"
 ```
 
-Test fixtures (ANSI, Unicode, and OST format PST files) are in `FreePSTViewerTests/Fixtures/`.
+Test fixtures for the ANSI, Unicode, and OST formats are in `FreePSTViewerTests/Fixtures/`.
 
 ## License
 
-MIT License
-
-Copyright (c) 2025 Rex Lorenzo
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+MIT. See [LICENSE](LICENSE).
